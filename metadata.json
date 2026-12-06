@@ -1,0 +1,8 @@
+{
+  "name": "Remix Wonder Uganda",
+  "description": "Official artist showcase app for Wonder Uganda featuring latest releases, interactive music playback, lyrics, tour dates, and artist story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
